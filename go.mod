@@ -1,6 +1,6 @@
 module pkg.venceslau.dev/ynab
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/getkin/kin-openapi v0.149.0
@@ -17,7 +17,7 @@ require (
 	github.com/oasdiff/yaml3 v0.0.14 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
